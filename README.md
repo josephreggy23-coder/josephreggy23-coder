@@ -13,10 +13,10 @@
 
 <p align="center">
   <a href="https://github.com/josephreggy23-coder/gonchar-counterexample"><img src="assets/tiles/gonchar.png" width="15%" alt="Zeros of the Gonchar polynomial G(14; z)"></a>
-  <a href="https://github.com/josephreggy23-coder/lean-conjectures"><img src="assets/tiles/lean-conjectures.png" width="15%" alt="Lean 4 statement of gonchar_conj4_false"></a>
-  <a href="https://github.com/josephreggy23-coder/tbi-latent-states"><img src="assets/tiles/tbi-latent-states.png" width="15%" alt="Latent LFP state trajectories after TBI"></a>
-  <a href="https://github.com/josephreggy23-coder/habituation-pte"><img src="assets/tiles/habituation-pte.png" width="15%" alt="Visual habituation curves after injury"></a>
-  <a href="https://github.com/josephreggy23-coder/decision-geometry"><img src="assets/tiles/decision-geometry.png" width="15%" alt="Cross-temporal choice decoding in IBL Neuropixels data"></a>
+  <a href="https://github.com/josephreggy23-coder/leanconjectures"><img src="assets/tiles/lean-conjectures.png" width="15%" alt="Lean 4 statement of gonchar_conj4_false"></a>
+  <a href="https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling"><img src="assets/tiles/tbi-latent-states.png" width="15%" alt="Latent LFP state trajectories after TBI"></a>
+  <a href="https://github.com/josephreggy23-coder/Behavioral-PTE"><img src="assets/tiles/habituation-pte.png" width="15%" alt="Visual habituation curves after injury"></a>
+  <a href="https://github.com/josephreggy23-coder/IBL-Brain-Wide-Map"><img src="assets/tiles/decision-geometry.png" width="15%" alt="Cross-temporal choice decoding in IBL Neuropixels data"></a>
   <a href="https://github.com/josephreggy23-coder/cadence"><img src="assets/tiles/cadence.png" width="15%" alt="Astrocyte calcium latent-state recovery"></a>
 </p>
 
@@ -44,16 +44,16 @@
 
 ### Other math
 
-- **[lean-conjectures](https://github.com/josephreggy23-coder/lean-conjectures)** · Exact checkers and Lean 4 proofs for open problems on Stirling cycle polynomials and Sun's universal sums. Each result states what is proved, what is computed, and what is still open.
-- **[lean-proof-repair](https://github.com/josephreggy23-coder/lean-proof-repair)** · A language model formalizes, Lean judges, compiler diagnostics drive a bounded repair loop.
-- **[lean-diagnostics](https://github.com/josephreggy23-coder/lean-diagnostics)** · Turns failed proof attempts into an auditable failure taxonomy instead of a single success rate.
+- **[lean-conjectures](https://github.com/josephreggy23-coder/leanconjectures)** · Exact checkers and Lean 4 proofs for open problems on Stirling cycle polynomials and Sun's universal sums. Each result states what is proved, what is computed, and what is still open.
+- **[lean-proof-repair](https://github.com/josephreggy23-coder/Autoformalization-and-Iterative-Proof-Repair-with-Lean-and-Language-Models)** · A language model formalizes, Lean judges, compiler diagnostics drive a bounded repair loop.
+- **[lean-diagnostics](https://github.com/josephreggy23-coder/Lean-Proof-Diagnostics-Explorer)** · Turns failed proof attempts into an auditable failure taxonomy instead of a single success rate.
 
 ---
 
-<h2 align="center"><a href="https://github.com/josephreggy23-coder/tbi-latent-states">Neuroscience · The latent period after brain injury</a></h2>
+<h2 align="center"><a href="https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling">Neuroscience · The latent period after brain injury</a></h2>
 
 <p align="center">
-  <a href="https://github.com/josephreggy23-coder/tbi-latent-states">
+  <a href="https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/tbi-dark.png">
       <img src="assets/tbi-light.png" width="100%" alt="Per-fish latent state index rises with injury dose; state occupancy shifts toward the high-excitability state from 4 to 6 dpf.">
@@ -68,10 +68,10 @@
 
 ### Other neuroscience
 
-- **[pte-survival](https://github.com/josephreggy23-coder/pte-survival)** · Survival analysis of seizure latency after graded TBI, using LFP markers of excitation/inhibition balance and critical slowing. Leakage-tested leave-one-fish-out validation.
-- **[habituation-pte](https://github.com/josephreggy23-coder/habituation-pte)** · Visual habituation kinetics as an early behavioral predictor of later seizure-like activity, with orthogonal c-fos validation.
-- **[core-tbi](https://github.com/josephreggy23-coder/core-tbi)** · Did the animal recover its own movement strategy, or compensate? Within-animal counterfactual recovery modeling.
-- **[decision-geometry](https://github.com/josephreggy23-coder/decision-geometry)** · When stimulus, prior and choice become decodable in real IBL Neuropixels populations, and how stable that code is.
+- **[pte-survival](https://github.com/josephreggy23-coder/PTE-prediction-Via-Cox-modeling)** · Survival analysis of seizure latency after graded TBI, using LFP markers of excitation/inhibition balance and critical slowing. Leakage-tested leave-one-fish-out validation.
+- **[habituation-pte](https://github.com/josephreggy23-coder/Behavioral-PTE)** · Visual habituation kinetics as an early behavioral predictor of later seizure-like activity, with orthogonal c-fos validation.
+- **[core-tbi](https://github.com/josephreggy23-coder/CoRe-TBI)** · Did the animal recover its own movement strategy, or compensate? Within-animal counterfactual recovery modeling.
+- **[decision-geometry](https://github.com/josephreggy23-coder/IBL-Brain-Wide-Map)** · When stimulus, prior and choice become decodable in real IBL Neuropixels populations, and how stable that code is.
 - **[cadence](https://github.com/josephreggy23-coder/cadence)** · Separating astrocyte state dynamics from calcium-indicator memory, then testing in-silico control.
 - **[area7a-heading](https://github.com/josephreggy23-coder/area7a-heading)** · Visuo-vestibular heading discrimination in macaque area 7a, analysis for the Noel Lab (University of Minnesota).
 
