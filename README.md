@@ -39,12 +39,13 @@
 
 <p align="center">
   Brauchart, Dragnev, Saff and van de Woestijne conjectured (2012) that the zeros of <code>G(d; z)</code> in the lens <code>|z| &lt; 1, |z − 1| &lt; 1</code> lie on a curve convex from the left.<br>
-  At <b>d = 14</b> one zero sits strictly inside a triangle of three others. Full Lean&nbsp;4 proof with no <code>sorry</code>, plus an exact rational certificate.
+  At <b>d = 14</b> one zero sits strictly inside a triangle of three others. Full Lean&nbsp;4 proof with no <code>sorry</code>, plus an exact rational certificate.<br>
+  <a href="https://github.com/josephreggy23-coder/gonchar-counterexample/blob/main/paper.pdf">paper</a> · <a href="https://github.com/josephreggy23-coder/gonchar-counterexample/blob/main/Gonchar4.lean">Lean proof</a> · <a href="https://github.com/josephreggy23-coder/gonchar-counterexample/blob/main/exact14.py">certificate</a>
 </p>
 
 ### Other math
 
-- **[lean-conjectures](https://github.com/josephreggy23-coder/leanconjectures)** · Exact checkers and Lean 4 proofs for open problems on Stirling cycle polynomials and Sun's universal sums. Each result states what is proved, what is computed, and what is still open.
+- **[lean-conjectures](https://github.com/josephreggy23-coder/leanconjectures)** · Exact checkers and Lean 4 proofs for open problems on Stirling cycle polynomials and Sun's universal sums. Each result states what is proved, what is computed, and what is still open. [[papers](https://github.com/josephreggy23-coder/leanconjectures/tree/main/results)]
 - **[lean-proof-repair](https://github.com/josephreggy23-coder/Autoformalization-and-Iterative-Proof-Repair-with-Lean-and-Language-Models)** · A language model formalizes, Lean judges, compiler diagnostics drive a bounded repair loop.
 - **[lean-diagnostics](https://github.com/josephreggy23-coder/Lean-Proof-Diagnostics-Explorer)** · Turns failed proof attempts into an auditable failure taxonomy instead of a single success rate.
 
@@ -63,7 +64,8 @@
 
 <p align="center">
   Post-traumatic epilepsy appears after a silent latent period, the only window where intervention could help.<br>
-  A hidden Markov model fit on zebrafish LFP alone, never shown injury dose, recovers the dose ordering across 240 fish. Preregistered, with three negative controls.
+  A hidden Markov model fit on zebrafish LFP alone, never shown injury dose, recovers the dose ordering across 240 fish. Preregistered, with three negative controls.<br>
+  <a href="https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling/blob/main/docs/PREREGISTRATION.md">preregistration</a> · <a href="https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling/blob/main/results/NEGATIVE_CONTROLS.md">negative controls</a> · <a href="https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling/blob/main/docs/METHODS.md">methods</a>
 </p>
 
 ### Other neuroscience
@@ -71,7 +73,7 @@
 - **[pte-survival](https://github.com/josephreggy23-coder/PTE-prediction-Via-Cox-modeling)** · Survival analysis of seizure latency after graded TBI, using LFP markers of excitation/inhibition balance and critical slowing. Leakage-tested leave-one-fish-out validation.
 - **[habituation-pte](https://github.com/josephreggy23-coder/Behavioral-PTE)** · Visual habituation kinetics as an early behavioral predictor of later seizure-like activity, with orthogonal c-fos validation.
 - **[core-tbi](https://github.com/josephreggy23-coder/CoRe-TBI)** · Did the animal recover its own movement strategy, or compensate? Within-animal counterfactual recovery modeling.
-- **[decision-geometry](https://github.com/josephreggy23-coder/IBL-Brain-Wide-Map)** · When stimulus, prior and choice become decodable in real IBL Neuropixels populations, and how stable that code is.
+- **[decision-geometry](https://github.com/josephreggy23-coder/IBL-Brain-Wide-Map)** · When stimulus, prior and choice become decodable in real IBL Neuropixels populations, and how stable that code is. [[live explorer](https://decision-geometry-ibl.joseph-titus.chatgpt.site)]
 - **[cadence](https://github.com/josephreggy23-coder/cadence)** · Separating astrocyte state dynamics from calcium-indicator memory, then testing in-silico control.
 - **[area7a-heading](https://github.com/josephreggy23-coder/area7a-heading)** · Visuo-vestibular heading discrimination in macaque area 7a, analysis for the Noel Lab (University of Minnesota).
 
@@ -83,3 +85,5 @@
 - **Neuroscience:** the animal is the unit of inference. Splits are by subject and clutch, analysis plans are frozen before refitting, and negative results stay in the repo.
 
 </details>
+
+<p align="center"><sub>Open to research collaborations in formal mathematics and computational neuroscience. Email is the fastest way to reach me.</sub></p>
