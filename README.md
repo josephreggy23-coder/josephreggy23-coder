@@ -1,105 +1,85 @@
-<div align="center">
+<h1 align="center">Joseph Regito David</h1>
 
-# Joseph Regito David
+<p align="center">
+  I work on two things: disproving open conjectures with Lean&nbsp;4 checked counterexamples, and modeling how an injured brain drifts toward epilepsy.<br>
+  The math lives in formal proofs and exact certificates; the neuroscience runs on larval zebrafish TBI models and public Neuropixels recordings.
+</p>
 
-### Computational neuroscience · machine learning · research software
+<p align="center">
+  <a href="https://www.linkedin.com/in/joseph-david-85063635a/"><img src="assets/social/linkedin.svg" width="30" height="30" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:joseph.reggy23@gmail.com"><img src="assets/social/email.svg" width="30" height="30" alt="Email"></a>&nbsp;
+  <a href="https://github.com/josephreggy23-coder?tab=repositories"><img src="assets/social/github.svg" width="30" height="30" alt="Repositories"></a>
+</p>
 
-Building reproducible tools for biological data and human-health research.
+<p align="center">
+  <a href="https://github.com/josephreggy23-coder/gonchar-counterexample"><img src="assets/tiles/gonchar.png" width="15%" alt="Zeros of the Gonchar polynomial G(14; z)"></a>
+  <a href="https://github.com/josephreggy23-coder/lean-conjectures"><img src="assets/tiles/lean-conjectures.png" width="15%" alt="Lean 4 statement of gonchar_conj4_false"></a>
+  <a href="https://github.com/josephreggy23-coder/tbi-latent-states"><img src="assets/tiles/tbi-latent-states.png" width="15%" alt="Latent LFP state trajectories after TBI"></a>
+  <a href="https://github.com/josephreggy23-coder/habituation-pte"><img src="assets/tiles/habituation-pte.png" width="15%" alt="Visual habituation curves after injury"></a>
+  <a href="https://github.com/josephreggy23-coder/decision-geometry"><img src="assets/tiles/decision-geometry.png" width="15%" alt="Cross-temporal choice decoding in IBL Neuropixels data"></a>
+  <a href="https://github.com/josephreggy23-coder/cadence"><img src="assets/tiles/cadence.png" width="15%" alt="Astrocyte calcium latent-state recovery"></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-david-85063635a/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:joseph.reggy23@gmail.com)
-[![Repositories](https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/josephreggy23-coder?tab=repositories)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=josephreggy23-coder&style=flat-square&color=0f766e&label=profile+views" alt="Profile views">
+</p>
 
-</div>
+---
 
-## About
+<h2 align="center"><a href="https://github.com/josephreggy23-coder/gonchar-counterexample">Mathematics · Gonchar polynomials, Conjecture 4 is false</a></h2>
 
-I work at the intersection of neuroscience, data science, and software
-engineering. My focus is turning complex experimental data into analysis
-pipelines that are understandable, testable, and useful to researchers.
+<p align="center">
+  <a href="https://github.com/josephreggy23-coder/gonchar-counterexample">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/gonchar-dark.png">
+      <img src="assets/gonchar-light.png" width="100%" alt="Zeros of G(14; z). One zero in the lens lies strictly inside the triangle formed by three others.">
+    </picture>
+  </a>
+</p>
 
-I care about:
+<p align="center">
+  Brauchart, Dragnev, Saff and van de Woestijne conjectured (2012) that the zeros of <code>G(d; z)</code> in the lens <code>|z| &lt; 1, |z − 1| &lt; 1</code> lie on a curve convex from the left.<br>
+  At <b>d = 14</b> one zero sits strictly inside a triangle of three others. Full Lean&nbsp;4 proof with no <code>sorry</code>, plus an exact rational certificate.
+</p>
 
-- quantitative models that make assumptions explicit;
-- reliable workflows for high-dimensional and time-series data;
-- validation that respects the experimental design; and
-- documentation that makes research software easier to trust and reuse.
+### Other math
 
-## Technical focus
+- **[lean-conjectures](https://github.com/josephreggy23-coder/lean-conjectures)** · Exact checkers and Lean 4 proofs for open problems on Stirling cycle polynomials and Sun's universal sums. Each result states what is proved, what is computed, and what is still open.
+- **[lean-proof-repair](https://github.com/josephreggy23-coder/lean-proof-repair)** · A language model formalizes, Lean judges, compiler diagnostics drive a bounded repair loop.
+- **[lean-diagnostics](https://github.com/josephreggy23-coder/lean-diagnostics)** · Turns failed proof attempts into an auditable failure taxonomy instead of a single success rate.
 
-**Languages & analysis**<br>
-Python · SQL · NumPy · pandas · SciPy · scikit-learn
+---
 
-**Scientific computing**<br>
-Neural time series · electrophysiology · behavioral data · statistical modeling
-· reproducible research
+<h2 align="center"><a href="https://github.com/josephreggy23-coder/tbi-latent-states">Neuroscience · The latent period after brain injury</a></h2>
 
-**Engineering**<br>
-Data validation · nested cross-validation · testing · command-line tools ·
-technical documentation
+<p align="center">
+  <a href="https://github.com/josephreggy23-coder/tbi-latent-states">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/tbi-dark.png">
+      <img src="assets/tbi-light.png" width="100%" alt="Per-fish latent state index rises with injury dose; state occupancy shifts toward the high-excitability state from 4 to 6 dpf.">
+    </picture>
+  </a>
+</p>
 
-## Current interests
+<p align="center">
+  Post-traumatic epilepsy appears after a silent latent period, the only window where intervention could help.<br>
+  A hidden Markov model fit on zebrafish LFP alone, never shown injury dose, recovers the dose ordering across 240 fish. Preregistered, with three negative controls.
+</p>
 
-- neural population dynamics and electrophysiology;
-- interpretable machine learning for biomedical datasets;
-- adaptive and closed-loop modeling of biological systems; and
-- better interfaces between scientific analysis and usable software.
+### Other neuroscience
 
-## Selected projects
+- **[pte-survival](https://github.com/josephreggy23-coder/pte-survival)** · Survival analysis of seizure latency after graded TBI, using LFP markers of excitation/inhibition balance and critical slowing. Leakage-tested leave-one-fish-out validation.
+- **[habituation-pte](https://github.com/josephreggy23-coder/habituation-pte)** · Visual habituation kinetics as an early behavioral predictor of later seizure-like activity, with orthogonal c-fos validation.
+- **[core-tbi](https://github.com/josephreggy23-coder/core-tbi)** · Did the animal recover its own movement strategy, or compensate? Within-animal counterfactual recovery modeling.
+- **[decision-geometry](https://github.com/josephreggy23-coder/decision-geometry)** · When stimulus, prior and choice become decodable in real IBL Neuropixels populations, and how stable that code is.
+- **[cadence](https://github.com/josephreggy23-coder/cadence)** · Separating astrocyte state dynamics from calcium-indicator memory, then testing in-silico control.
+- **[area7a-heading](https://github.com/josephreggy23-coder/area7a-heading)** · Visuo-vestibular heading discrimination in macaque area 7a, analysis for the Noel Lab (University of Minnesota).
 
-- [Latent-period epileptogenesis via Markov modeling](https://github.com/josephreggy23-coder/Latent-Period-Epileptogenesis-Assessment-Via-Markov-Modeling) —
-  hidden-Markov modeling of larval-zebrafish LFP after traumatic brain injury.
-- [Behavioral PTE](https://github.com/josephreggy23-coder/Behavioral-PTE) —
-  visual-habituation kinetics as a candidate predictor of later seizure-like activity.
-- [PTE prediction via Cox modeling](https://github.com/josephreggy23-coder/PTE-prediction-Via-Cox-modeling) —
-  survival analysis of PTZ-evoked seizure latency after TBI using LFP markers.
-- [Decision geometry (IBL Brain-Wide Map)](https://github.com/josephreggy23-coder/IBL-Brain-Wide-Map) —
-  population decoding and cross-temporal dynamics in real IBL Neuropixels recordings.
-- [CoRe-TBI](https://github.com/josephreggy23-coder/CoRe-TBI) — within-animal
-  counterfactual recovery modeling of movement after traumatic brain injury.
-- [Lean Proof Diagnostics Explorer](https://github.com/josephreggy23-coder/Lean-Proof-Diagnostics-Explorer) —
-  transparent failure analysis of Lean proof-attempt logs.
-- [Autoformalization and iterative proof repair](https://github.com/josephreggy23-coder/Autoformalization-and-Iterative-Proof-Repair-with-Lean-and-Language-Models) —
-  a Lean generation/verification loop with language-model proof repair.
-- [Gravitational-wave inference engine](https://github.com/josephreggy23-coder/gw-inference-engine) —
-  a dependency-light gravitational-wave inference teaching pipeline.
-- [Astro transient pipeline](https://github.com/josephreggy23-coder/astro-transient-pipeline) —
-  simulated multi-messenger transient triage, from alert stream to
-  follow-up queue.
-- [Planetary autonomy sim](https://github.com/josephreggy23-coder/planetary-autonomy-sim) —
-  seeded terrain generation and cost-based rover route planning.
-- [TREADSENTINEL (6PPD alternatives)](https://github.com/josephreggy23-coder/Computational-Assessment-of-Safer-6PPD-Alternatives) —
-  cross-endpoint toxicity assessment and evidence-gated screening of 6PPD
-  tire-antiozonant alternatives.
-- [Multilayer perceptron from scratch](https://github.com/josephreggy23-coder/Multilayer-Perceptron-MLP-) —
-  a NumPy-only MLP with backpropagation, calibration metrics, and tests.
-- [PharmaBlast](https://github.com/josephreggy23-coder/pharmablast) —
-  physics-informed modeling of fluorescence-based detection of
-  pharmaceutical-laden microplastics in water.
-- [JHU CT viewer demo](https://github.com/josephreggy23-coder/JHUdemo) —
-  browser-based CT scan and per-voxel segmentation viewer (Niivue/WebGL2).
-- [CADENCE](https://github.com/josephreggy23-coder/cadence) —
-  sensor-aware glial calcium modeling, latent-state inference, and
-  in-silico control.
-- [Area 7a heading](https://github.com/josephreggy23-coder/area7a-heading) —
-  visuo-vestibular heading discrimination in macaque posterior parietal
-  area 7a.
+<details>
+<summary><b>How I check my own work</b></summary>
+<br>
 
-## Working principles
+- **Math:** a claim is either machine-checked in Lean (no <code>sorry</code>, no <code>native_decide</code>, axioms listed) or labeled as computation or heuristic. Nothing here is peer reviewed yet, and I do not assert priority.
+- **Neuroscience:** the animal is the unit of inference. Splits are by subject and clutch, analysis plans are frozen before refitting, and negative results stay in the repo.
 
-```text
-Question → measurable endpoint → leakage-safe analysis → reproducible result
-```
-
-I prefer small, well-tested analytical steps over opaque complexity. When a
-model is not supported by the data, I document that limitation clearly and use
-it to guide the next experiment.
-
-## Contact
-
-If you are working on computational neuroscience, biomedical data, or research
-software, I would be glad to connect.
-
-[LinkedIn](https://www.linkedin.com/in/joseph-david-85063635a/) ·
-[Repositories](https://github.com/josephreggy23-coder?tab=repositories) ·
-[Email](mailto:joseph.reggy23@gmail.com)
+</details>
