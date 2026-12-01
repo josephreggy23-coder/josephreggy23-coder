@@ -25,4 +25,4 @@ python sweep.py
 
 The script writes [the figure](feedback.png) and [the sweep table](sweep.csv) beside itself. The run is deterministic. To investigate sensitivity to the assumed rhythm, change PERIOD and rerun with the same delays.
 
-Run `python profile_figure.py` to render the four-panel profile figure from the specimen photograph, per-fish table, simulated traces and sweep results. Image credit and data links accompany the figure in the profile README.
+Run `python profile_figure.py` to render the archived four-panel figure from the specimen photograph, per-fish table, simulated traces and sweep results. The specimen photograph is by [CSIRO](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_7598_larval_zebra.jpg), used under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
