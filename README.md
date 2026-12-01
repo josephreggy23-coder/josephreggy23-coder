@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner-bw.png" alt="Joseph David, Neuroscience" width="100%"><br><sub>Banner: EEG recording photo by Laurens R. Krol, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and desaturated.</sub></p>
+<p align="center"><img src="assets/banner-jr.png" alt="Joseph Reggy, Neuroscience" width="100%"><br><sub>Banner: EEG recording photo by Laurens R. Krol, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and desaturated.</sub></p>
 
 ### Neuroscience
 
@@ -8,7 +8,6 @@
 - [Electrophysiological Survival Modeling of Seizure Susceptibility After Brain Injury](https://github.com/josephreggy23-coder/post-traumatic-seizure-survival-modeling)
 - [Acute Visual Habituation Kinetics as an Early Marker of Post-Traumatic Epilepsy](https://github.com/josephreggy23-coder/post-traumatic-habituation-markers)
 - [Counterfactual Modeling of Motor Recovery After Traumatic Brain Injury](https://github.com/josephreggy23-coder/counterfactual-motor-recovery-tbi)
-- [Browser-Based CT Segmentation Review for the BodyMaps Atlas](https://github.com/josephreggy23-coder/JHUdemo)
 
 ### Mathematics
 
