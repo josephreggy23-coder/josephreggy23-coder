@@ -4,9 +4,11 @@ I work on **computational neuroscience and closed-loop neuromodulation**. I use 
 
 [Email](mailto:joseph.reggy23@gmail.com) ・ [LinkedIn](https://www.linkedin.com/in/joseph-david-85063635a/) ・ [Research repositories](https://github.com/josephreggy23-coder?tab=repositories)
 
-[![Two phase portraits of the same simulated oscillator on identical axes. Immediate feedback produces an inward spiral. A 15-step delay produces an outward spiral.](experiments/delayed-feedback/phase-portrait.png)](experiments/delayed-feedback)
+![Four research panels showing a reference photograph of larval zebrafish, per-fish state indices across injury groups, simulated oscillator traces, and relative oscillation power across feedback gains and delays.](assets/research-figure.png)
 
-Each loop is one simulated cycle. The dot marks the final state. Power is measured relative to the same oscillator with feedback off. [Run the experiment](experiments/delayed-feedback) · [Inspect the gain sweep](experiments/delayed-feedback/sweep.csv)
+**A–B · Electrophysiology.** Reference photograph of larval zebrafish (A). Each point in B represents one fish’s mean inferred state across recorded sessions. Horizontal bars show group means (60 fish per group). [Per-fish data](assets/tbi_dose_ordering_state_index.csv) · [Specimen photograph by CSIRO, resized](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_7598_larval_zebra.jpg) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+**C–D · In silico feedback.** In a separate oscillator model, feedback begins at step 40 (C). The heatmap shows mean power relative to the uncontrolled run (D). Blue indicates damping and red indicates amplification. [Model and code](experiments/delayed-feedback) · [Sweep data](experiments/delayed-feedback/sweep.csv)
 
 ## Selected research
 
