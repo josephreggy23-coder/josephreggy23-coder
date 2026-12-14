@@ -11,3 +11,5 @@ desktop.ini
 .env
 *.log
 .env.*
+__pycache__/
+*.py[cod]
