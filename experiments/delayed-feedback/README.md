@@ -19,7 +19,7 @@ At a 15-step delay the measurement is three eighths of a cycle old in the uncont
 From this directory, run the following commands with Python 3.
 
 ```sh
-python -m pip install matplotlib
+python -m pip install matplotlib numpy
 python sweep.py
 ```
 
