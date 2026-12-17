@@ -13,3 +13,5 @@ desktop.ini
 .env.*
 __pycache__/
 *.py[cod]
+.venv/
+venv/
