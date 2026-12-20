@@ -16,7 +16,7 @@ At a 15-step delay the measurement is three eighths of a cycle old in the uncont
 
 ## Reproduce the figure
 
-From this directory, run the following commands with Python 3.
+From this directory, run the following commands with Python 3. The same two packages are all `profile_figure.py` needs.
 
 ```sh
 python -m pip install matplotlib numpy
