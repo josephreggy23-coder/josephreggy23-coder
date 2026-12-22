@@ -1,4 +1,7 @@
-"""Plot within-slice responses from CADENCE's published H1R summary table."""
+"""Plot within-slice responses from CADENCE's published H1R summary table.
+
+Reads h1r_slice_delta_auc.csv and writes cadence-slices.png, both beside this script.
+"""
 import csv
 from collections import defaultdict
 from pathlib import Path
