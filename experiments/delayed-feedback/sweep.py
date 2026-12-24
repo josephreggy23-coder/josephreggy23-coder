@@ -17,6 +17,7 @@ DELAYS = (0, 5, 10, 15)
 
 
 def simulate(gain, delay):
+    """Return the states, mean squared state magnitude and mean squared command."""
     states = [1 + 0j]
     effort = 0.0
     for t in range(STEPS):
